@@ -56,6 +56,12 @@ section {
   section { scroll-margin-top: 64px; }
 }
 
+@media (max-width: 720px) {
+  body { font-size: 15px; }
+  .sc-dTvVRJ { height: 200px; }
+  section { scroll-margin-top: 58px; }
+}
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);

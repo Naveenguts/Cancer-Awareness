@@ -13,11 +13,15 @@ const Banner = styled(motion.img)`
 
 const Container = styled.div`
   display: grid;
-  gridtemplatecolumns: 1fr 1fr;
-  alignitems: stretch;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
   gap: 0;
-  maxwidth: 1400px;
+  max-width: 1400px;
   margin: 0 auto;
+
+  @media(max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
   
   @media(max-width: 900px) {
     grid-template-columns: 1fr;
@@ -27,7 +31,7 @@ const Container = styled.div`
 const HeroPanel = styled(motion.div)`
   background: linear-gradient(135deg, #e8852f 0%, #d97229 100%);
   color: white;
-  padding: 60px 48px;
+  padding: 48px 36px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -45,6 +49,14 @@ const HeroPanel = styled(motion.div)`
     border-radius: 50%;
     transform: translate(100px, -100px);
   }
+
+  @media(max-width: 900px) {
+    padding: 42px 28px;
+  }
+
+  @media(max-width: 600px) {
+    padding: 32px 22px;
+  }
 `;
 
 const InfoSection = styled(motion.section)`
@@ -57,6 +69,12 @@ const InfoSection = styled(motion.section)`
   
   @media(max-width: 900px) {
     grid-template-columns: 1fr;
+    margin: 32px auto;
+    gap: 24px;
+  }
+
+  @media(max-width: 600px) {
+    padding: 0 14px;
   }
 `;
 
@@ -74,6 +92,11 @@ const ContentBox = styled.div`
     font-size: 18px;
     font-weight: 500;
     color: #222;
+  }
+
+  @media(max-width: 600px) {
+    p { font-size: 15px; line-height: 1.7; }
+    p:first-child { font-size: 17px; }
   }
 `;
 
@@ -107,7 +130,7 @@ const SideCard = styled(motion.aside)`
 export default function Landing() {
   return (
     <Wrapper id="home">
-      <Container style={{ display: "grid", gridTemplateColumns: "1fr 1fr", alignItems: "stretch", gap: 0 }}>
+      <Container>
         <HeroPanel
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
@@ -117,18 +140,18 @@ export default function Landing() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 0.9 }}
             transition={{ delay: 0.2 }}
-            style={{ fontSize: 26, fontWeight: 600, letterSpacing: "1px", marginBottom: 12 }}
+            style={{ fontSize: "clamp(18px, 3vw, 26px)", fontWeight: 600, letterSpacing: "1px", marginBottom: 12 }}
           >
             Rise Against
           </motion.div>
-          <h1 style={{ fontSize: 72, fontWeight: 900, color: "#fff", margin: "0 0 8px 0", textShadow: "0 2px 4px rgba(0,0,0,0.1)" }}>
+          <h1 style={{ fontSize: "clamp(38px, 8vw, 72px)", fontWeight: 900, color: "#fff", margin: "0 0 8px 0", textShadow: "0 2px 4px rgba(0,0,0,0.1)" }}>
             AWARENESS
           </h1>
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
-            style={{ marginTop: 20, maxWidth: "100%", color: "rgba(255,255,255,0.95)", fontSize: 16, lineHeight: 1.7, fontWeight: 500 }}
+            style={{ marginTop: 20, maxWidth: "100%", color: "rgba(255,255,255,0.95)", fontSize: "clamp(14px, 3vw, 16px)", lineHeight: 1.7, fontWeight: 500 }}
           >
             In India, cancer incidence is rising rapidly. We're committed to increasing cancer literacy and empowering communities through awareness, prevention, and support.
           </motion.p>
