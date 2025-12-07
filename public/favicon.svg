@@ -1,0 +1,27 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+    </style>
+  </defs>
+  
+  <!-- Circular border -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#6b2b7a" stroke-width="2"/>
+  
+  <!-- Left ribbon loop -->
+  <path d="M 50 80 Q 40 70 35 80 Q 30 95 50 110" fill="none" stroke="#e8852f" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Right ribbon loop -->
+  <path d="M 150 80 Q 160 70 165 80 Q 170 95 150 110" fill="none" stroke="#e8852f" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Center knot -->
+  <circle cx="100" cy="100" r="12" fill="#6b2b7a"/>
+  <circle cx="100" cy="100" r="8" fill="#e8852f"/>
+  <circle cx="100" cy="100" r="4" fill="#6b2b7a"/>
+  
+  <!-- Left tail -->
+  <line x1="50" y1="110" x2="40" y2="130" stroke="#e8852f" stroke-width="7" stroke-linecap="round"/>
+  
+  <!-- Right tail -->
+  <line x1="150" y1="110" x2="160" y2="130" stroke="#e8852f" stroke-width="7" stroke-linecap="round"/>
+</svg>

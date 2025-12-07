@@ -2,6 +2,13 @@
   text-align: center;
 }
 
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+  margin: 0;
+  background: #fff;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -26,6 +33,27 @@
 
 .App-link {
   color: #61dafb;
+}
+
+a { color: inherit; }
+
+footer a { color: #fff; }
+
+/* Ensure anchor scrolling leaves space for the sticky navbar */
+section {
+  scroll-margin-top: 84px;
+}
+
+/* hero banner image styling */
+.sc-dTvVRJ {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .sc-dTvVRJ { height: 220px; }
+  section { scroll-margin-top: 64px; }
 }
 
 @keyframes App-logo-spin {
